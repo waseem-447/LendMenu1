@@ -1,0 +1,119 @@
+/* ========== Font ========== */
+@font-face {
+    font-family: 'DG Agnadeen';
+    src: url('DGAgnadeen.woff2') format('woff2'),
+         url('DGAgnadeen-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ========== Reset ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== Body ========== */
+body {
+    min-height: 100vh;
+    background-image: url('MenuBG.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* ========== Logo ========== */
+.logo-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 10;
+}
+
+.logo {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ========== Welcome Message ========== */
+.welcome-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    opacity: 0;
+    transition: all 1s ease;
+    z-index: 5;
+    width: 90%;
+    max-width: 400px;
+}
+
+.welcome-title {
+    font-family: 'DG Agnadeen', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #E9E0D0;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.5);
+    margin-bottom: 12px;
+}
+
+.welcome-text {
+    font-family: 'DG Agnadeen', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #E9E0D0;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+}
+
+/* ========== Options Buttons ========== */
+.options-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.option-btn {
+    font-family: 'DG Agnadeen', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #E9E0D0;
+    background: rgba(255, 255, 255, 0.08);
+    border: 2px solid #E9E0D0;
+    border-radius: 50px;
+    padding: 14px 40px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(10px);
+    letter-spacing: 0.5px;
+    min-width: 140px;
+}
+
+.option-btn:hover {
+    background: #E9E0D0;
+    color: #1a1a1a;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.option-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LendMenu - Menu</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="LendPoint.png">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="menu-header">
+        <img src="LendLogo.png" alt="LendLogo" class="menu-logo">
+    </header>
+
+    <!-- Main Content -->
+    <main class="menu-content">
+
+        <!-- Cold Section -->
+        <div class="menu-section">
+            <button class="section-toggle" id="coldToggle">
+                <span class="section-title">البارد</span>
+                <span class="section-arrow" id="coldArrow">▼</span>
+            </button>
+
+            <div class="section-items" id="coldItems">
+                <!-- Product 1: Iced Caramel Latte -->
+                <div class="product-card" id="product1">
+                    <!-- Poster Container -->
+                    <div class="poster" id="poster1">
+                        
+                        <!-- Layer 1: Poster Background -->
+                        <img src="CLmenu.png" 
+                             alt="Poster Background" 
+                             class="poster-bg">
+
+                        <!-- Layer 2: Draggable Coffee Cup -->
+                        <img src="SpanishMenu.png" 
+                             alt="Coffee Cup" 
+                             class="poster-cup" 
+                             id="coffeeCup">
+
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="product-info">
+                        <h3 class="product-name">آيسد كراميل لاتيه</h3>
+                        <p class="product-price">24 ر.س</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="menu.js"></script>
+</body>
+</html>
